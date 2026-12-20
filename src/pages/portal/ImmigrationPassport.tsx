@@ -713,7 +713,7 @@ const ImmigrationPassport = () => {
             <div className="space-y-3">
               <p className="text-sm text-muted-foreground">Want to earn money by inviting friends and family to D.O.M.E.?</p>
               <div className="space-y-2">
-                <div className="flex items-center gap-2 text-sm"><CheckCircle2 className="w-4 h-4 text-secondary shrink-0" /><span>$5 per paid signup</span></div>
+                {/* <div className="flex items-center gap-2 text-sm"><CheckCircle2 className="w-4 h-4 text-secondary shrink-0" /><span>$5 per paid signup</span></div> */}
                 <div className="flex items-center gap-2 text-sm"><CheckCircle2 className="w-4 h-4 text-secondary shrink-0" /><span>$10 per export packet purchased</span></div>
                 <div className="flex items-center gap-2 text-sm"><CheckCircle2 className="w-4 h-4 text-secondary shrink-0" /><span>$1 recurring monthly commission</span></div>
               </div>
